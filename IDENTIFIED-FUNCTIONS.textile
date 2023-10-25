@@ -8,9 +8,9 @@ SI.NO                       FUNCTIONS
 7)                          COPY,SCAN,PRINT
 8)                          IT CONVERTS SOFTCOPY INTO HARDCOPY 
 9)                          SENSING OF PAPER(A4,A5)
-10)                          PRINT ALL STYLE FONT AND SIZE
-11)                          PROTECT FORM DANGEROUS
-12)                          ALERT AFTER COMPLETING PRINTING PROCESS
-13)                          ALERT WHEN THE MACHINE IS START
-14)                          ALERT WHEN THE PAPER EMPTY 
+10)                          PRINT ALL STYLE FONT AND SIZE                     
+11)                   
+ALERT AFTER COMPLETING PRINTING PROCESS
+12)                          ALERT WHEN THE MACHINE IS STARTED
+13)                          ALERT WHEN THE PAPERS ARE LESS
              
