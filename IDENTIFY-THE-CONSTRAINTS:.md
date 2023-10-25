@@ -1,4 +1,4 @@
-SL.NO                           CONSTRAINTS
+SL.NO                                     CONSTRAINTS
                     
 1.                      PRINTING MACHINE SHOULD BE IN THE SHAPE OF REACTA
 2.                      MACHINE SHOULD WORK 4 TO 5 HOURS.
