@@ -1,6 +1,6 @@
 SL.NO                                     CONSTRAINTS
                     
-1.                      PRINTING MACHINE SHOULD BE IN THE SHAPE OF REACTA
+1.                      PRINTING MACHINE SHOULD BE IN THE SHAPE OF REACTANGLE
 2.                      MACHINE SHOULD WORK 4 TO 5 HOURS.
 3.                      PRINTING MACHINE PRICE SHOULD BE UNDER 5000.
 4.                      MACHINES RANGE SHOULD BE OF 4MB TO 128MB.
