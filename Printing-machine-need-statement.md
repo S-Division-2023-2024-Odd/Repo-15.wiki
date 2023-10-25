@@ -1,0 +1,1 @@
+A printer is a device that accepts text,images and graphic input from a computer or from internet and transfers the information onto the paper.
