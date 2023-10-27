@@ -3,7 +3,7 @@ SI.NO          OBJECTIVES
 2.        Should be semi automatic
 3.        Use all type of inks
 4.        Light weight
-5.        Font and size adjustment 
+5.        Font and size adjustment  
 6.        Quality control
 7.        Print quality of printing should be good
 8.        It should print on various materials like paper, cardboard, fabrics
