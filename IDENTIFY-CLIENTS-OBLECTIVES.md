@@ -14,4 +14,5 @@ SI.NO          OBJECTIVES
 13.       All kind of alterting system for different activities
 14.       It should be eco-friendly
 15.       It should be rechargeable 
-16.       Warranty should be more   
+16.       Warranty should be more 
+17.       It should have cooling system  
