@@ -17,10 +17,10 @@ S.NO            QUESTIONS                                     ANSWERS           
 
    OBSERVATION OF SURVEYS                  REQUIRMENTS
                    
-1. Weight of machine.                       =      It should be light weight.
-2. Cost                                     =      Must be built within minimum budget.
-3. No. of printouts per minute.             =      Must print atleast 6 papers/minute.
-4. Power consumption.                       =      It must consume less power.
-5. Refilling of ink.                        =      It must be easy to refill.
-6. Warranty.                                =      Warranty must be atleast for 3 years.
+1. WEIGHT OF MACHINE.                      IT SHOULD BE LIGHT WEIGHT.
+2. COST.                                   MUST BE BUILT WITHIN MINIMUM BUDGET.
+3. NO. OF PRINTOUTS PER MINUTE .           MUST PRINT ATLEAST 6 PAPERS/MINUTE.
+4. POWER CONSUMPTION.                      IT MUST CONSUME LESS POWER .
+5. REFILLING OF INK.                       IT MUST BE EASY TO REFILL.
+6. WARRANTY.                               WARRANTY MUST BE ATLEAST FOR 3 YEARS. 
 
