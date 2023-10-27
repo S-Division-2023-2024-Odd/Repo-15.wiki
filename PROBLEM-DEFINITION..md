@@ -11,4 +11,7 @@ S.NO            QUESTIONS                                     ANSWERS           
                                                          IT CONVERTS SOFT COPY INTO HARD COPY    
 7.        WHAT SHOULD BE THE COLOUR OF INK?                  BLACK,GREEN                                          CONSTRAINTS
 8.        IT SHOLD BE RECHARGEABLE AND ECOFRIENDLY?           YES                                                 OBJECTIVES
-9.        HOW MANY KINDS OF OUTPUT SHOULD GIVE?             BLANK AND WHITE,COLOUR PRINTOUT AND FAX             FUNCTION.
+9.        HOW MANY KINDS OF OUTPUT SHOULD GIVE?             BLANK AND WHITE,COLOUR PRINTOUT AND FAX             FUNCTION.                                                      
+
+3.2 BASIC SURVEY AND REQUIRMENTS.
+
