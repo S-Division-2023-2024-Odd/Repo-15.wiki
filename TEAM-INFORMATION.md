@@ -31,7 +31,6 @@
 
  # 3)SOUMYA B K
 
-![Screenshot_20231028-203537~3](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147792680/73b915bb-92b4-4c6c-b8a8-d488159c72b8)
 
 
 
