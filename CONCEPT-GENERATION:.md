@@ -15,6 +15,18 @@
 8|PRINTING MECHANISM|![WhatsApp Image 2023-10-24 at 16 38 27_b5c83f5b](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147687389/c7247139-760c-4642-b8f6-acf5170e4596)|![WhatsApp Image 2023-10-24 at 16 38 27_3b6e364f](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147687389/9d6593dc-cd30-431a-8a4a-dbc27df4939a)|![WhatsApp Image 2023-10-24 at 16 38 27_2ac0247d](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147687389/373ef373-1eee-44b6-a10b-95a7b45fef03)|![WhatsApp Image 2023-10-24 at 16 38 28_5b6f4fae](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147687389/998d7f8c-a97b-4f01-ae37-c9311a32b0f2)
 9|PRINTOUTS|![WhatsApp Image 2023-10-23 at 14 24 20_9d3dcd7c](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147687389/e60e934a-9339-490a-82db-0b4439b4f3d8)|![WhatsApp Image 2023-10-23 at 14 24 37_f18dc2d6](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147687389/35a76f63-ee00-411f-a364-dfb0d6cff182)|![WhatsApp Image 2023-10-28 at 17 11 23_dd10214a](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147687389/33b99beb-9ce7-47c6-b6ca-40879331fc69)|![WhatsApp Image 2023-10-28 at 17 38 59_0b269ff4](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147687389/5ee86df4-2e40-48ff-a2cf-8b0e1b1ffc3b)
 
+## GENERATED CONCEPT
+### CONCEPT 1:
+![WhatsApp Image 2023-10-29 at 15 14 34_bfb6d7bc](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147687389/7662f994-08a3-4ba5-8678-08280c32fe17)
+### CONCEPT 2:
+![WhatsApp Image 2023-10-29 at 14 59 30_91508bc7](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147687389/2b09604c-d19f-45ae-b0eb-ca2ef946353f)
+### CONCEPT 3:
+![WhatsApp Image 2023-10-29 at 15 14 34_0b0e4ae4](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147687389/108ade9c-968a-403d-b18f-ec22aca84d6b)
+### CONCEPT 4:
+![WhatsApp Image 2023-10-29 at 15 14 34_43718cad](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147687389/6180a958-3695-47b1-a2b7-485849671052)
+
+
+
 
 
 
