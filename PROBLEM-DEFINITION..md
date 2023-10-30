@@ -1,3 +1,6 @@
+## NEED STATEMENT:
+A printer is a device that accepts text,images and graphic input from a computer or from internet or from scanning and transfers the information onto the paper and gives the output in the form of colour or black and white printout.
+
 ## 3.1 QUESTION AND ANSWER:
 
 |S.NO|QUESTION|ANSWER|OBJECTIVES/CONSTRAINTS/FUNCTIONS|
