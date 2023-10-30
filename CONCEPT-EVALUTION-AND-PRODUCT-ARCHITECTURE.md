@@ -1,2 +1,11 @@
 ## JUSTIFICATIONS FOR SCORE GIVEN
 DESIGN OBJECTIVE|WEIGHT|DESIGN1|DESIGN2|DESIGN3|DESIGN4|
+----------------|------|-------|-------|-------|-------|
+SAFETY|6|+|+|0|+
+EASE TO USE|7|-|-|0|+
+PROTABILITY|5|-|+|0|+
+STANDARD|4|++|-|0|-
+COST|4|-|+|0|++
+SCORE(+)||8|15|0|19
+SCORE(-)||-22|-11|0|-11
+TOTAL||-14|4|0|8
