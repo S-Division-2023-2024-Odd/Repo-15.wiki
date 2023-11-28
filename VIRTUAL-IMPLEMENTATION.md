@@ -51,10 +51,19 @@
 
 
 ## 2. 3D MODELING OF PARTS:
+![WhatsApp Image 2023-11-28 at 13 05 32_53046e77](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147687389/60832bc7-fbfc-4c0d-958a-b2672cd711de)
+![WhatsApp Image 2023-11-28 at 13 05 51_20282422](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147687389/77f07e3d-80f3-49fa-ae59-41ad85d3f6a3)
+![WhatsApp Image 2023-11-28 at 13 05 41_84e89e36](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147687389/60ca76fe-ae28-4222-a774-15aee9a60c31)
+![WhatsApp Image 2023-11-28 at 13 10 19_06f3a966](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147687389/8e8a3c83-bc43-4ab2-8211-57507ab47882)
+![WhatsApp Image 2023-11-28 at 13 10 19_0b59abe2](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147687389/98f7efad-3cbc-4326-bd83-ef0f84d8cd14)
 
 
 
-![WhatsApp Image 2023-11-28 at 13 05 35_9d0fe38a](https://github.com/S-Division-2023-2024-Odd/Repo-15/assets/147687389/508539ec-33de-4af7-a5df-51e99209690f)
+
+
+
+
+
 
 
 
