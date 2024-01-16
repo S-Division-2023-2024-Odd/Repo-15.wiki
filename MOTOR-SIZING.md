@@ -34,7 +34,7 @@ F=u*m*g
  6.2745kg-cm
 ----------------
 
-Rated RPM at 12v=15
+Rated RPM at 12v=10
 ----------------
 
 DC Motor Selection 2
