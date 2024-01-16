@@ -1,4 +1,4 @@
-DC Motor Selection
+DC Motor Selection 1
 ------------------
 Torque=F*r
 
@@ -37,7 +37,7 @@ F=u*m*g
 Rated RPM at 12v=15
 ----------------
 
-DC Motor Selection
+DC Motor Selection 2
 ------------------
 Torque=F*r
 -------------------
@@ -83,32 +83,29 @@ F=m*g
 
 POWER SUPPLY
 ---------------
-One DC motor=12v
+ DC motor 1 =12v
 -----------------------------------
-
-One Servo motor=4.8-6.6v
+ DC motor 2 =12v
 ---------------------------------------------
 
-current through 12v DC motor=450mA
--------------------------------------------------
-
-current through 4.8v-6.6v Servo motor=1400mA
+current through 12v DC motor=300mA
+----------------------------------------------
 -------------------------------------------------------------
 
 by multiply with the FOS=1.5
 ----------------------------------------------------------
 
-for 12V 450mA  of current flow through DC motor
+for 12V 300mA  of current flow through DC motor
 ----------------------------------------------------------
 
 
 Adapter selection
 ---------------------------------------------------
 
-for  450mA  we require Adapter voltage of 12v
+for   300mA  we require Adapter voltage of 12v 
 ---------------------------------------------------------
 
-for   1400mA we require Adapter voltage of 4.8v-6.6v
+for   300mA we require Adapter voltage of 12v
 ------------------------------------------------------------
 
 
